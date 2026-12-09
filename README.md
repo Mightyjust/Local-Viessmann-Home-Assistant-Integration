@@ -1,4 +1,4 @@
-# Viessmann Local Heating Assistant für Home Assistant
+# Viessmann Local Heating Integration für Home Assistant
 
 Home-Assistant-Integration für das lokale Gateway [Local-Viessmann-Optolink-Home-Assistant](https://github.com/Mightyjust/Local-Viessmann-Optolink-Home-Assistant). Ohne Cloud, ohne Viessmann-Konto, ohne MQTT. Die Integration spricht nur mit dem Gateway auf dem Raspberry Pi, nicht direkt mit der Heizung.
 
@@ -8,8 +8,8 @@ Home-Assistant-Integration für das lokale Gateway [Local-Viessmann-Optolink-Hom
 
 1. HACS öffnen, Menü oben rechts, **Benutzerdefinierte Repositories**.
 2. Adresse `https://github.com/Mightyjust/Local-Viessmann-Home-Assistant-Integration` eintragen, Kategorie **Integration**.
-3. „Viessmann Local Heating Assistant“ herunterladen, Home Assistant neu starten.
-4. Läuft das Gateway im selben Netz, erscheint es unter Einstellungen, Geräte und Dienste als „Entdeckt“ (nur den API-Token eingeben). Sonst von Hand: Einstellungen, Geräte und Dienste, Integration hinzufügen, „Viessmann Local Heating Assistant“. Einzugeben sind Adresse und Port des Gateways (Standard 8080) und der API-Token. Der Token steht im Dashboard des Gateways unter System, oder in `data/api_token` auf dem Raspberry Pi.
+3. „Viessmann Local Heating Integration“ herunterladen, Home Assistant neu starten.
+4. Läuft das Gateway im selben Netz, erscheint es unter Einstellungen, Geräte und Dienste als „Entdeckt“ (nur den API-Token eingeben). Sonst von Hand: Einstellungen, Geräte und Dienste, Integration hinzufügen, „Viessmann Local Heating Integration“. Einzugeben sind Adresse und Port des Gateways (Standard 8080) und der API-Token. Der Token steht im Dashboard des Gateways unter System, oder in `data/api_token` auf dem Raspberry Pi.
 
 Von Hand geht es auch: den Ordner `custom_components/viessmann_local` in das Konfigurationsverzeichnis von Home Assistant kopieren und neu starten.
 
@@ -56,10 +56,19 @@ data:
     - {on: "17:00", off: "22:00"}
 ```
 
+### Thermostat und Warmwasser
+
+| Entität | Was sie zeigt und ändert |
+|---|---|
+| `climate.heizung_heizkreis_m2` | **Heizen** und **Aus** (Aus ist die Betriebsart „Nur Warmwasser“: Heizung aus, Warmwasser und Frostschutz laufen weiter). Solltemperatur normal (10 bis 30 °C). Voreinstellungen: Keine, **Eco** (Sparbetrieb) und **Party**. Während Party zeigt und ändert die Solltemperatur die Party-Raumtemperatur. Die Aktion „Heizen“ oder „Leerlauf“ folgt der Heizkreispumpe. |
+| `water_heater.heizung_warmwasser` | Ist- und Solltemperatur (30 bis 60 °C). Der Zustand zeigt „heating“ (Ladepumpe läuft), „idle“ oder „off“. |
+
+Die Regelung bleibt bei der Viessmann-Steuerung: Die Entitäten verändern nur Sollwerte und Betriebsarten, genau wie das Display. Das Warmwasser hat bewusst keinen Ein/Aus-Schalter, denn „Aus“ wäre auf dieser Anlage die Betriebsart des ganzen Heizkreises („Abschaltbetrieb“). Die Entitäten ändern nur, wenn am Gateway Schreiben eingeschaltet und der Wert freigegeben ist. Sonst sind sie nur lesend.
+
 ## Grenzen dieser Version
 
-- Keine `climate`- und `water_heater`-Entitäten. Sie kommen, sobald das Schreiben an der echten Heizung getestet ist.
-- Getestet ist die Integration mit automatischen Tests (Home-Assistant-Testumgebung gegen ein simuliertes Gateway), noch nicht in einer laufenden Home-Assistant-Instanz. Ein Zirkulationsprogramm gibt es nicht: Die unterstützte Anlage hat keine Zirkulationspumpe.
+- Getestet ist die Integration mit automatischen Tests (Home-Assistant-Testumgebung gegen ein simuliertes Gateway). Die Schreibzugriffe selbst sind am Display der echten Heizung geprüft. Ein Zirkulationsprogramm gibt es nicht: Die unterstützte Anlage hat keine Zirkulationspumpe.
+- Das Thermostat hat keine Ist-Raumtemperatur, weil die Anlage keinen Raumfühler hat.
 
 ## Lizenz
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0
+- Neu: `climate`-Entität für den Heizkreis (Heizen/Aus, Solltemperatur, Voreinstellungen Eco und Party) und `water_heater`-Entität für das Warmwasser (Ist- und Solltemperatur).
+- Der Name ist jetzt "Viessmann Local Heating Integration". Jede Version wird als GitHub-Release veroeffentlicht, damit HACS die Versionsnummer statt eines Commit-Hashes zeigt.
+
 ## 0.3.0
 - Neu: automatische Erkennung des Gateways im Netz (mDNS). Nur der Token ist noch einzugeben. Ändert sich die IP-Adresse, wird der Eintrag selbst aktualisiert.
 
