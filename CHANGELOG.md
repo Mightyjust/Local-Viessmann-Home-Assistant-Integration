@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.3.0
+- Neu: automatische Erkennung des Gateways im Netz (mDNS). Nur der Token ist noch einzugeben. Ändert sich die IP-Adresse, wird der Eintrag selbst aktualisiert.
+
 ## 0.2.0
 - Lizenz: GPL-3.0.
 - Neu: Schalter für Partybetrieb und Sparbetrieb, Party-Temperatur als Zahl.

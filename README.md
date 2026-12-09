@@ -9,7 +9,7 @@ Home-Assistant-Integration für das lokale Gateway [Local-Viessmann-Optolink-Hom
 1. HACS öffnen, Menü oben rechts, **Benutzerdefinierte Repositories**.
 2. Adresse `https://github.com/Mightyjust/Local-Viessmann-Home-Assistant-Integration` eintragen, Kategorie **Integration**.
 3. „Viessmann Local Heating Assistant“ herunterladen, Home Assistant neu starten.
-4. Einstellungen, Geräte und Dienste, Integration hinzufügen, „Viessmann Local Heating Assistant“. Einzugeben sind Adresse und Port des Gateways (Standard 8080) und der API-Token. Der Token steht im Dashboard des Gateways unter System, oder in `data/api_token` auf dem Raspberry Pi.
+4. Läuft das Gateway im selben Netz, erscheint es unter Einstellungen, Geräte und Dienste als „Entdeckt“ (nur den API-Token eingeben). Sonst von Hand: Einstellungen, Geräte und Dienste, Integration hinzufügen, „Viessmann Local Heating Assistant“. Einzugeben sind Adresse und Port des Gateways (Standard 8080) und der API-Token. Der Token steht im Dashboard des Gateways unter System, oder in `data/api_token` auf dem Raspberry Pi.
 
 Von Hand geht es auch: den Ordner `custom_components/viessmann_local` in das Konfigurationsverzeichnis von Home Assistant kopieren und neu starten.
 
