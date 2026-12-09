@@ -1,6 +1,7 @@
 # Changelog
 
 ## 0.2.0
+- Lizenz: GPL-3.0.
 - Neu: Schalter für Partybetrieb und Sparbetrieb, Party-Temperatur als Zahl.
 - Neu: Sensoren für die Zeitprogramme Heizung und Warmwasser (Schaltzeiten von heute, ganze Woche als Attribute) und Dienst `set_schedule` zum Ändern.
 - Neu: Binärsensor Ferienprogramm mit den Diensten `set_holiday` und `clear_holiday`.

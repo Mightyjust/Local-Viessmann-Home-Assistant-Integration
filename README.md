@@ -60,3 +60,7 @@ data:
 
 - Keine `climate`- und `water_heater`-Entitäten. Sie kommen, sobald das Schreiben an der echten Heizung getestet ist.
 - Getestet ist die Integration mit automatischen Tests (Home-Assistant-Testumgebung gegen ein simuliertes Gateway), noch nicht in einer laufenden Home-Assistant-Instanz. Ein Zirkulationsprogramm gibt es nicht: Die unterstützte Anlage hat keine Zirkulationspumpe.
+
+## Lizenz
+
+GNU General Public License, Version 3 (GPL-3.0), siehe `LICENSE`. Copyright (C) 2026 Mighty.
