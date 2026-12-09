@@ -1,10 +1,14 @@
 # Viessmann Local Heating Integration für Home Assistant
 
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Mightyjust&repository=Local-Viessmann-Home-Assistant-Integration&category=integration)
+
 Home-Assistant-Integration für das lokale Gateway [Local-Viessmann-Optolink-Home-Assistant](https://github.com/Mightyjust/Local-Viessmann-Optolink-Home-Assistant). Ohne Cloud, ohne Viessmann-Konto, ohne MQTT. Die Integration spricht nur mit dem Gateway auf dem Raspberry Pi, nicht direkt mit der Heizung.
 
 **Voraussetzung:** Das Gateway läuft und ist erreichbar (Installation siehe dessen Repository).
 
 ## Installation über HACS
+
+Am schnellsten geht es mit dem Knopf oben: Er öffnet dein Home Assistant mit diesem Repository in HACS (HACS muss schon installiert sein). Oder von Hand:
 
 1. HACS öffnen, Menü oben rechts, **Benutzerdefinierte Repositories**.
 2. Adresse `https://github.com/Mightyjust/Local-Viessmann-Home-Assistant-Integration` eintragen, Kategorie **Integration**.
