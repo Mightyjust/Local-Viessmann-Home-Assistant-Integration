@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.1
+- Beim manuellen Einrichten sucht die Integration kurz im Netz und sagt, wenn sie ein Gateway gefunden hat. Adresse und Port sind dann schon eingetragen.
+
 ## 0.4.0
 - Neu: `climate`-Entität für den Heizkreis (Heizen/Aus, Solltemperatur, Voreinstellungen Eco und Party) und `water_heater`-Entität für das Warmwasser (Ist- und Solltemperatur).
 - Der Name ist jetzt "Viessmann Local Heating Integration". Jede Version wird als GitHub-Release veroeffentlicht, damit HACS die Versionsnummer statt eines Commit-Hashes zeigt.
