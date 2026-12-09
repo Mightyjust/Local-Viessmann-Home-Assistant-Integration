@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.3
+- Der Hilfe-Link (?) und der Fehler-Link zeigen jetzt auf das Integrations-Repository statt auf das Gateway-Repository.
+
 ## 0.4.2
 - Neu: eigenes Icon und Logo (Ordner `brand`), das Home Assistant ab 2026.3 direkt aus der Integration laedt.
 
