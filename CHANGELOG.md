@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.2
+- Neu: eigenes Icon und Logo (Ordner `brand`), das Home Assistant ab 2026.3 direkt aus der Integration laedt.
+
 ## 0.4.1
 - Beim manuellen Einrichten sucht die Integration kurz im Netz und sagt, wenn sie ein Gateway gefunden hat. Adresse und Port sind dann schon eingetragen.
 
